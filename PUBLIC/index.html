@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital Tree Tracker 🌳</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Add Tree -->
+    <div class="card">
+      <h2>Add Tree</h2>
+      <input id="species" type="text" placeholder="Tree species">
+      <input id="date" type="date">
+      <input id="userId" type="text" placeholder="User ID">
+      <button class="btn" id="addTreeBtn">Add Tree</button>
+    </div>
+
+    <!-- View Trees -->
+    <div class="card">
+      <h2>Total Trees</h2>
+      <button class="btn" id="viewTreesBtn">View Trees</button>
+      <div id="treeList"></div>
+    </div>
+
+    <!-- Generate Report -->
+    <div class="card">
+      <h2>Generate Green Impact Report</h2>
+      <button class="btn" id="generateReportBtn">Generate Report</button>
+      <p id="report"></p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
